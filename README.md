@@ -1,0 +1,1 @@
+[![CI Platzi](https://github.com/LEONGO037/laboratorio-github-actions/actions/workflows/ci.yml/badge.svg)](https://github.com/LEONGO037/laboratorio-github-actions/actions/workflows/ci.yml)
