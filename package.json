@@ -1,0 +1,12 @@
+{
+  "name": "laboratorio-github-actions",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test",
+    "lint": "standard",
+    "build": "echo 'Build completado exitosamente'"
+  },
+  "devDependencies": {
+    "standard": "^17.1.0"
+  }
+}
